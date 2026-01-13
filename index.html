@@ -1,0 +1,1836 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bispo Reforma | Especialistas em Reformas e Construção Civil</title>
+    <meta name="description" content="+6 anos transformando espaços. Reformas residenciais e comerciais com qualidade, transparência e compromisso. Orçamento gratuito!">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+    <style>
+        :root {
+            --primary-blue: #1a5fb4;
+            --secondary-blue: #0d4a9e;
+            --accent-orange: #ff6b35;
+            --light-orange: #ff8e5c;
+            --white: #ffffff;
+            --light-gray: #f8f9fa;
+            --medium-gray: #e9ecef;
+            --dark-gray: #495057;
+            --text-color: #2d3748;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            --shadow-hover: 0 20px 40px rgba(0, 0, 0, 0.12);
+            --transition: all 0.3s ease;
+            --border-radius: 12px;
+            --container-width: 1200px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', 'Poppins', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        body {
+            color: var(--text-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background-color: var(--white);
+        }
+
+        .container {
+            width: 100%;
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            padding: 100px 0;
+        }
+
+        .section-light {
+            background-color: var(--light-gray);
+        }
+
+        /* Header - Navigation */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .header-scrolled {
+            padding: 10px 0;
+            box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            transition: var(--transition);
+        }
+
+        .header-scrolled .nav-container {
+            padding: 10px 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+            color: var(--white);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            box-shadow: 0 4px 10px rgba(26, 95, 180, 0.2);
+        }
+
+        .logo-text {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary-blue);
+            line-height: 1.2;
+        }
+
+        .logo-text span {
+            color: var(--accent-orange);
+            display: block;
+            font-size: 1rem;
+            font-weight: 600;
+            margin-top: 2px;
+        }
+
+        .navbar {
+            display: flex;
+            gap: 35px;
+            align-items: center;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 600;
+            font-size: 1rem;
+            transition: var(--transition);
+            position: relative;
+            padding: 5px 0;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .nav-links a.active {
+            color: var(--accent-orange);
+        }
+
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 3px;
+            background: var(--accent-orange);
+            bottom: 0;
+            left: 0;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .cta-button {
+            background: linear-gradient(135deg, var(--accent-orange), var(--light-orange));
+            color: var(--white);
+            padding: 14px 32px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            box-shadow: 0 4px 15px rgba(255, 107, 53, 0.3);
+            white-space: nowrap;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(255, 107, 53, 0.4);
+        }
+
+        .cta-button.secondary {
+            background: transparent;
+            border: 2px solid var(--white);
+            box-shadow: none;
+        }
+
+        .cta-button.secondary:hover {
+            background: var(--white);
+            color: var(--primary-blue);
+            border-color: var(--white);
+        }
+
+        .menu-toggle {
+            display: none;
+            font-size: 28px;
+            cursor: pointer;
+            color: var(--primary-blue);
+            background: none;
+            border: none;
+        }
+
+        /* Hero Section - Redesenhada */
+        .hero {
+            padding: 180px 0 120px;
+            margin-top: 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(rgba(26, 95, 180, 0.92), rgba(13, 74, 158, 0.92)), 
+                        url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+            z-index: -1;
+        }
+
+        .hero-content {
+            text-align: center;
+            color: var(--white);
+            max-width: 850px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 10px 25px;
+            border-radius: 50px;
+            margin-bottom: 25px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .hero-title {
+            font-size: 3.2rem;
+            margin-bottom: 25px;
+            line-height: 1.2;
+            font-weight: 800;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 40px;
+            opacity: 0.95;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 60px;
+            flex-wrap: wrap;
+        }
+
+        .hero-stat {
+            text-align: center;
+        }
+
+        .hero-stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--accent-orange);
+            margin-bottom: 5px;
+        }
+
+        .hero-stat-label {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        /* Section Titles */
+        .section-header {
+            text-align: center;
+            margin-bottom: 70px;
+        }
+
+        .section-subtitle {
+            display: block;
+            color: var(--accent-orange);
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+
+        .section-description {
+            color: var(--dark-gray);
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+
+        /* Services Section - Organizada por Categorias */
+        .services {
+            padding: 100px 0;
+        }
+
+        .services-categories {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+        }
+
+        .category-btn {
+            padding: 12px 28px;
+            background: var(--white);
+            border: 2px solid var(--medium-gray);
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .category-btn.active, .category-btn:hover {
+            background: var(--primary-blue);
+            color: var(--white);
+            border-color: var(--primary-blue);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            padding: 35px 30px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 1px solid var(--medium-gray);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--primary-blue);
+        }
+
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            color: var(--white);
+            font-size: 32px;
+            box-shadow: 0 8px 20px rgba(26, 95, 180, 0.2);
+        }
+
+        .service-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: var(--primary-blue);
+        }
+
+        /* Process Section - Timeline Design */
+        .process {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+
+        .process-timeline {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .process-timeline::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 3px;
+            height: 100%;
+            background: var(--accent-orange);
+            opacity: 0.3;
+        }
+
+        .process-step {
+            display: flex;
+            align-items: center;
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .process-step:nth-child(odd) {
+            flex-direction: row;
+        }
+
+        .process-step:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .step-number {
+            width: 70px;
+            height: 70px;
+            background: var(--accent-orange);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            font-weight: 700;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 2;
+            box-shadow: 0 8px 20px rgba(255, 107, 53, 0.3);
+        }
+
+        .step-content {
+            width: calc(50% - 60px);
+            background: var(--white);
+            border-radius: var(--border-radius);
+            padding: 30px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--medium-gray);
+        }
+
+        .step-content h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: var(--primary-blue);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Team Section - Cards Design */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .team-card {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 1px solid var(--medium-gray);
+        }
+
+        .team-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .team-header {
+            padding: 30px 30px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+            color: var(--white);
+        }
+
+        .team-avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            background: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-blue);
+            font-size: 40px;
+            overflow: hidden;
+            border: 4px solid var(--white);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .team-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .team-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 8px;
+        }
+
+        .team-role {
+            font-size: 1rem;
+            opacity: 0.9;
+            margin-bottom: 5px;
+        }
+
+        .team-contact {
+            padding: 20px 30px;
+            font-size: 0.9rem;
+            color: var(--dark-gray);
+        }
+
+        /* Values Section - Grid Design */
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .value-card {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            padding: 35px 30px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 1px solid var(--medium-gray);
+            text-align: center;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--primary-blue);
+        }
+
+        .value-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 28px;
+            margin: 0 auto 25px;
+            box-shadow: 0 8px 20px rgba(26, 95, 180, 0.2);
+        }
+
+        .value-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: var(--primary-blue);
+        }
+
+        /* Portfolio Section - Masonry Grid */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .portfolio-item {
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            position: relative;
+            transition: var(--transition);
+        }
+
+        .portfolio-item:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .portfolio-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .portfolio-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .portfolio-info {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+            color: var(--white);
+            padding: 25px;
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .portfolio-info h3 {
+            font-size: 1.3rem;
+            margin-bottom: 5px;
+        }
+
+        /* Testimonials - Cards Design */
+        .testimonials-slider {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .testimonial-card {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            padding: 40px;
+            box-shadow: var(--shadow);
+            margin: 20px;
+            border: 1px solid var(--medium-gray);
+            position: relative;
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 5rem;
+            color: var(--accent-orange);
+            opacity: 0.2;
+            font-family: serif;
+            line-height: 1;
+        }
+
+        .testimonial-content {
+            margin-bottom: 25px;
+            font-size: 1.1rem;
+            font-style: italic;
+            color: var(--dark-gray);
+            position: relative;
+            z-index: 1;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            padding-top: 20px;
+            border-top: 1px solid var(--medium-gray);
+        }
+
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-right: 15px;
+            background: var(--primary-blue);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 24px;
+            font-weight: 600;
+        }
+
+        .author-info h4 {
+            color: var(--primary-blue);
+            margin-bottom: 5px;
+        }
+
+        /* Contact Section */
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 50px;
+            align-items: start;
+        }
+
+        .contact-info h3 {
+            font-size: 1.8rem;
+            color: var(--primary-blue);
+            margin-bottom: 25px;
+        }
+
+        .contact-methods {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .contact-method {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+        }
+
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 22px;
+            flex-shrink: 0;
+            box-shadow: 0 8px 20px rgba(26, 95, 180, 0.2);
+        }
+
+        .contact-details h4 {
+            color: var(--primary-blue);
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+
+        .contact-form {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            padding: 40px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--medium-gray);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--text-color);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 15px 20px;
+            border: 2px solid var(--medium-gray);
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: var(--transition);
+            background: var(--white);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-blue);
+            box-shadow: 0 0 0 3px rgba(26, 95, 180, 0.1);
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+            color: var(--white);
+            padding: 80px 0 30px;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .footer-brand {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .footer-logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            color: var(--white);
+        }
+
+        .footer-logo span {
+            color: var(--accent-orange);
+        }
+
+        .footer-about {
+            margin-bottom: 25px;
+            opacity: 0.9;
+            line-height: 1.8;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-links a {
+            width: 45px;
+            height: 45px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-decoration: none;
+            transition: var(--transition);
+            font-size: 18px;
+        }
+
+        .social-links a:hover {
+            background: var(--accent-orange);
+            transform: translateY(-3px);
+        }
+
+        .footer-section h3 {
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+            color: var(--white);
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .footer-section h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background: var(--accent-orange);
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent-orange);
+            transform: translateX(5px);
+        }
+
+        .footer-links a i {
+            font-size: 12px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1200px) {
+            .hero-title {
+                font-size: 2.8rem;
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .process-timeline::before {
+                left: 40px;
+            }
+            
+            .process-step {
+                flex-direction: row !important;
+                margin-left: 80px;
+            }
+            
+            .step-number {
+                left: 40px;
+                transform: translateX(-50%);
+            }
+            
+            .step-content {
+                width: 100%;
+            }
+            
+            .hero-title {
+                font-size: 2.5rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .menu-toggle {
+                display: block;
+            }
+            
+            .nav-links {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                width: 100%;
+                background: var(--white);
+                flex-direction: column;
+                align-items: center;
+                padding: 30px 0;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+                transition: var(--transition);
+                gap: 0;
+                z-index: 999;
+            }
+            
+            .nav-links.active {
+                left: 0;
+            }
+            
+            .nav-links a {
+                padding: 20px 0;
+                width: 80%;
+                text-align: center;
+                border-bottom: 1px solid var(--medium-gray);
+            }
+            
+            .navbar {
+                gap: 20px;
+            }
+            
+            .hero {
+                padding: 150px 0 80px;
+            }
+            
+            .hero-title {
+                font-size: 2.2rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .hero-stats {
+                gap: 30px;
+            }
+            
+            .section {
+                padding: 80px 0;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .services-grid,
+            .portfolio-grid,
+            .team-grid,
+            .values-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .contact-form {
+                padding: 30px 20px;
+            }
+            
+            .testimonial-card {
+                padding: 30px 20px;
+                margin: 10px;
+            }
+        }
+
+        /* Animation Classes */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .stagger-delay-1 { transition-delay: 0.1s; }
+        .stagger-delay-2 { transition-delay: 0.2s; }
+        .stagger-delay-3 { transition-delay: 0.3s; }
+        .stagger-delay-4 { transition-delay: 0.4s; }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-tools"></i>
+                </div>
+                <div class="logo-text">BISPO REFORMA<br><span>Especialistas em Construção Civil</span></div>
+            </a>
+            
+            <nav class="navbar">
+                <div class="nav-links" id="navLinks">
+                    <a href="#home" class="active">Início</a>
+                    <a href="#services">Serviços</a>
+                    <a href="#process">Processo</a>
+                    <a href="#portfolio">Portfólio</a>
+                    <a href="#team">Equipe</a>
+                    <a href="#values">Valores</a>
+                    <a href="#contact">Contato</a>
+                </div>
+                
+                <a href="#contact" class="cta-button">
+                    <i class="fas fa-file-invoice-dollar"></i>
+                    Orçamento Grátis
+                </a>
+                
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content fade-in">
+                <div class="hero-badge">
+                    <i class="fas fa-award"></i> +6 Anos de Experiência
+                </div>
+                <h1 class="hero-title">Transformamos Seu Espaço Com <span style="color: var(--accent-orange);">Excelência e Compromisso</span></h1>
+                <p class="hero-subtitle">Especialistas em engenharia e reformas, fundamentados na excelência técnica, inovação e rigor qualitativo. Realizamos transformações arquitetônicas inspiradoras que superam expectativas.</p>
+                
+                <div class="hero-buttons">
+                    <a href="#contact" class="cta-button">
+                        <i class="fas fa-calendar-check"></i>
+                        Solicitar Orçamento
+                    </a>
+                    <a href="#portfolio" class="cta-button secondary">
+                        <i class="fas fa-images"></i>
+                        Ver Trabalhos
+                    </a>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <div class="hero-stat-number">6+</div>
+                        <div class="hero-stat-label">Anos no Mercado</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-number">50+</div>
+                        <div class="hero-stat-label">Projetos Concluídos</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-number">12</div>
+                        <div class="hero-stat-label">Serviços Especializados</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-number">100%</div>
+                        <div class="hero-stat-label">Clientes Satisfeitos</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section section-light" id="services">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-subtitle">Nossas Especialidades</span>
+                <h2 class="section-title">Serviços Completos em Construção Civil</h2>
+                <p class="section-description">Oferecemos soluções integradas para todos os tipos de projetos, desde pequenas reformas até construções completas, com qualidade garantida e mão de obra especializada.</p>
+            </div>
+            
+            <div class="services-categories fade-in stagger-delay-1">
+                <button class="category-btn active" data-category="all">
+                    <i class="fas fa-th"></i>
+                    Todos os Serviços
+                </button>
+                <button class="category-btn" data-category="construction">
+                    <i class="fas fa-hard-hat"></i>
+                    Construção
+                </button>
+                <button class="category-btn" data-category="renovation">
+                    <i class="fas fa-home"></i>
+                    Reformas
+                </button>
+                <button class="category-btn" data-category="specialized">
+                    <i class="fas fa-tools"></i>
+                    Especializados
+                </button>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Serviços de Construção -->
+                <div class="service-card fade-in stagger-delay-1" data-category="construction">
+                    <div class="service-icon">
+                        <i class="fas fa-hard-hat"></i>
+                    </div>
+                    <h3>CONSTRUÇÃO CIVIL</h3>
+                    <p>Construções do zero e ampliações com planejamento detalhado, materiais de qualidade e execução impecável.</p>
+                </div>
+                
+                <!-- Serviços de Reforma -->
+                <div class="service-card fade-in stagger-delay-2" data-category="renovation">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>REFORMA RESIDENCIAL</h3>
+                    <p>Transformação completa de residências com atenção aos detalhes, estilo do cliente e máxima funcionalidade.</p>
+                </div>
+                
+                <!-- Serviços Especializados -->
+                <div class="service-card fade-in stagger-delay-3" data-category="specialized">
+                    <div class="service-icon">
+                        <i class="fas fa-th"></i>
+                    </div>
+                    <h3>DRYWALL</h3>
+                    <p>Instalação e manutenção de paredes e forros em drywall com acabamento impecável e design moderno.</p>
+                </div>
+                
+                <div class="service-card fade-in stagger-delay-1" data-category="specialized">
+                    <div class="service-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>INSTALAÇÕES ELÉTRICAS</h3>
+                    <p>Sistemas elétricos residenciais e comerciais com total segurança, qualidade e conformidade com normas técnicas.</p>
+                </div>
+                
+                <div class="service-card fade-in stagger-delay-2" data-category="specialized">
+                    <div class="service-icon">
+                        <i class="fas fa-faucet"></i>
+                    </div>
+                    <h3>INSTALAÇÕES HIDRÁULICAS</h3>
+                    <p>Sistemas hidráulicos completos com materiais de primeira linha, garantia de funcionamento e durabilidade.</p>
+                </div>
+                
+                <div class="service-card fade-in stagger-delay-3" data-category="specialized">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-roller"></i>
+                    </div>
+                    <h3>PINTURA E REVESTIMENTO</h3>
+                    <p>Aplicação de revestimentos cerâmicos, porcelanatos, pedras naturais e pintura com técnicas modernas.</p>
+                </div>
+                
+                <div class="service-card fade-in stagger-delay-1" data-category="specialized">
+                    <div class="service-icon">
+                        <i class="fas fa-drafting-compass"></i>
+                    </div>
+                    <h3>ARQUITETURA E ENGENHARIA</h3>
+                    <p>Projetos arquitetônicos completos, laudos técnicos e acompanhamento de obras com expertise técnica.</p>
+                </div>
+                
+                <div class="service-card fade-in stagger-delay-2" data-category="specialized">
+                    <div class="service-icon">
+                        <i class="fas fa-hammer"></i>
+                    </div>
+                    <h3>SERRALHERIA E MARCENARIA</h3>
+                    <p>Trabalhos em metal e madeira com design personalizado, acabamento premium e funcionalidade.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section" id="process">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-subtitle">Como Trabalhamos</span>
+                <h2 class="section-title">Processo de Trabalho Estruturado</h2>
+                <p class="section-description">Nossa abordagem metódica garante qualidade, transparência e satisfação em cada etapa do projeto, desde o primeiro contato até a entrega final.</p>
+            </div>
+            
+            <div class="process-timeline">
+                <!-- Passo 1 -->
+                <div class="process-step fade-in">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3><i class="fas fa-clipboard-list"></i> Consulta Inicial e Orçamento</h3>
+                        <p>Primeiro contato para entender suas necessidades, expectativas e elaborar um orçamento detalhado e transparente, sem compromisso.</p>
+                    </div>
+                </div>
+                
+                <!-- Passo 2 -->
+                <div class="process-step fade-in stagger-delay-1">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3><i class="fas fa-ruler-combined"></i> Planejamento e Design</h3>
+                        <p>Desenvolvimento do projeto executivo com visualizações 3D, seleção de materiais e planejamento detalhado para sua aprovação.</p>
+                    </div>
+                </div>
+                
+                <!-- Passo 3 -->
+                <div class="process-step fade-in stagger-delay-2">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3><i class="fas fa-hammer"></i> Execução do Projeto</h3>
+                        <p>Mão de obra especializada, acompanhamento constante e comunicação transparente para garantir excelência em cada etapa da obra.</p>
+                    </div>
+                </div>
+                
+                <!-- Passo 4 -->
+                <div class="process-step fade-in stagger-delay-3">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3><i class="fas fa-check-circle"></i> Finalização e Entrega</h3>
+                        <p>Entrega do projeto concluído com limpeza final, vistoria detalhada e garantia em todos os serviços executados.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section section-light" id="team">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-subtitle">Conheça Nossa Equipe</span>
+                <h2 class="section-title">Profissionais Especializados</h2>
+                <p class="section-description">Contamos com uma equipe multidisciplinar de profissionais qualificados e experientes, comprometidos com a excelência em cada projeto.</p>
+            </div>
+            
+            <div class="team-grid">
+                <!-- Nilton S. Bispo -->
+                <div class="team-card fade-in">
+                    <div class="team-header">
+                        <div class="team-avatar">
+                            <i class="fas fa-hard-hat"></i>
+                        </div>
+                        <h3>NILTON S. BISPO</h3>
+                        <div class="team-role">Azulegista, Eletricista e Gerente de Obras</div>
+                    </div>
+                    <div class="team-contact">
+                        <p>Fundador da Bispo Reforma com mais de 6 anos de experiência no mercado de construção civil. Especialista em gestão de obras e execução de projetos complexos.</p>
+                    </div>
+                </div>
+                
+                <!-- Carlos Augusto -->
+                <div class="team-card fade-in stagger-delay-1">
+                    <div class="team-header">
+                        <div class="team-avatar">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h3>CARLOS AUGUSTO</h3>
+                        <div class="team-role">Sócio e Especialista Multifuncional</div>
+                    </div>
+                    <div class="team-contact">
+                        <p><strong>Telefone:</strong> (11) 95987-7798</p>
+                        <p>Pedreiro, azulejista, instalador de Drywall, eletricista, encanador e pintor. Responsável pelo gerenciamento de equipe e execução técnica.</p>
+                    </div>
+                </div>
+                
+                <!-- Eloisa A. Salinas -->
+                <div class="team-card fade-in stagger-delay-2">
+                    <div class="team-header">
+                        <div class="team-avatar">
+                            <i class="fas fa-drafting-compass"></i>
+                        </div>
+                        <h3>ELOISA A. SALINAS</h3>
+                        <div class="team-role">Arquiteta e Urbanista</div>
+                    </div>
+                    <div class="team-contact">
+                        <p><strong>Instagram:</strong> @studiolightmeisara</p>
+                        <p>Especialização em Design de Interiores pela Escola Panamericana de Arte e pós-graduação em Lighting Design. Responsável pelos projetos arquitetônicos.</p>
+                    </div>
+                </div>
+                
+                <!-- Arthur M. Bispo -->
+                <div class="team-card fade-in stagger-delay-3">
+                    <div class="team-header">
+                        <div class="team-avatar">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <h3>ARTHUR M. BISPO</h3>
+                        <div class="team-role">Social Media e Comunicação</div>
+                    </div>
+                    <div class="team-contact">
+                        <p><strong>Instagram:</strong> @bispo_arthurmorais</p>
+                        <p>Responsável por alimentar as redes sociais com fotos e vídeos, expondo os processos da Bispo Reforma ao público e criando conexões com os clientes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="section" id="values">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-subtitle">Nosso Compromisso</span>
+                <h2 class="section-title">Valores que nos Guiam</h2>
+                <p class="section-description">Nossos valores representam a base sólida sobre a qual construímos nossa reputação e nosso compromisso duradouro com a excelência, qualidade e satisfação do cliente.</p>
+            </div>
+            
+            <div class="values-grid">
+                <div class="value-card fade-in">
+                    <div class="value-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>Excelência e Dedicação Única</h3>
+                    <p>Valorizamos a singularidade de cada projeto, reconhecendo que cada cliente possui necessidades e visões distintas.</p>
+                </div>
+                
+                <div class="value-card fade-in stagger-delay-1">
+                    <div class="value-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Qualidade Intransigente</h3>
+                    <p>Comprometemo-nos a utilizar apenas produtos de alta qualidade e tecnologia avançada em todas as etapas.</p>
+                </div>
+                
+                <div class="value-card fade-in stagger-delay-2">
+                    <div class="value-icon">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <h3>Foco na Satisfação do Cliente</h3>
+                    <p>Nosso maior objetivo é superar as expectativas dos nossos clientes, garantindo plena satisfação em cada projeto.</p>
+                </div>
+                
+                <div class="value-card fade-in stagger-delay-3">
+                    <div class="value-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Colaboração e Transparência</h3>
+                    <p>Acreditamos na importância da comunicação transparente e no trabalho colaborativo com nossos clientes.</p>
+                </div>
+                
+                <div class="value-card fade-in stagger-delay-4">
+                    <div class="value-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Respeito e Profissionalismo</h3>
+                    <p>Cultivamos um ambiente de respeito mútuo, integridade e ética em todas as nossas interações.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="section section-light" id="portfolio">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-subtitle">Nossos Trabalhos</span>
+                <h2 class="section-title">Portfólio de Projetos Realizados</h2>
+                <p class="section-description">Confira alguns dos nossos projetos executados com excelência, atenção aos detalhes e compromisso com a satisfação do cliente.</p>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1453&q=80" alt="Reforma de cozinha residencial">
+                    <div class="portfolio-info">
+                        <h3>Reforma Completa de Cozinha</h3>
+                        <p>Residencial • São Paulo</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item fade-in stagger-delay-1">
+                    <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80" alt="Reforma de escritório comercial">
+                    <div class="portfolio-info">
+                        <h3>Escritório Corporativo Moderno</h3>
+                        <p>Comercial • São Paulo</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item fade-in stagger-delay-2">
+                    <img src="https://images.unsplash.com/photo-1620625515035-ee6c7d5e04fe?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80" alt="Reforma de banheiro moderno">
+                    <div class="portfolio-info">
+                        <h3>Banheiro de Luxo Completo</h3>
+                        <p>Residencial • São Paulo</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section" id="testimonials">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-subtitle">Depoimentos</span>
+                <h2 class="section-title">O Que Nossos Clientes Dizem</h2>
+                <p class="section-description">A satisfação dos nossos clientes é nossa maior recompensa. Confira os depoimentos de quem já confiou em nosso trabalho.</p>
+            </div>
+            
+            <div class="testimonials-slider swiper fade-in">
+                <div class="swiper-wrapper">
+                    <!-- Depoimento 1 -->
+                    <div class="testimonial-card swiper-slide">
+                        <div class="testimonial-content">
+                            "São super competentes, comprometidos e caprichosos, recomendo. Estou muito satisfeito com os detalhes, eles mandam super bem."
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">R</div>
+                            <div class="author-info">
+                                <h4>Ricardo Morais</h4>
+                                <p>Cliente Satisfeito</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Depoimento 2 -->
+                    <div class="testimonial-card swiper-slide">
+                        <div class="testimonial-content">
+                            "A experiência que tivemos com a Bispo Reforma superou todas as expectativas. Antes deles, tivemos inúmeros problemas com as construtoras anteriores nos causando muito transtorno e desanimo. A BR chegou para fazer com que pudéssemos voltar a sonhar novamente! Posso falar com toda a certeza que eles não nos trataram apenas como clientes, mas sim como seres humanos com sonhos e expectativas! Sempre seremos gratas a BR!"
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">F</div>
+                            <div class="author-info">
+                                <h4>Fernanda Garozzo</h4>
+                                <p>Cliente Satisfeita</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Depoimento 3 -->
+                    <div class="testimonial-card swiper-slide">
+                        <div class="testimonial-content">
+                            "A palavra que define a Bispo Reforma é confiança. Cumpriram todos os prazos estabelecidos e entregaram exatamente o que pedimos. Tivemos várias intercorrências durante a obra, foram resolutivos e produtos. São profissionais excelentes e realizam um serviço de qualidade."
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">H</div>
+                            <div class="author-info">
+                                <h4>Helida da Silva</h4>
+                                <p>Cliente Satisfeita</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-light" id="contact">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-subtitle">Entre em Contato</span>
+                <h2 class="section-title">Vamos Transformar seu Espaço Juntos</h2>
+                <p class="section-description">Solicite um orçamento gratuito e sem compromisso. Nossa equipe está pronta para atender você com a qualidade e compromisso Bispo Reforma.</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info fade-in">
+                    <h3>Fale Conosco</h3>
+                    
+                    <div class="contact-methods">
+                        <!-- Telefone -->
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Telefones</h4>
+                                <p>(11) 99313-2994</p>
+                                <p>(11) 95987-7798</p>
+                            </div>
+                        </div>
+                        
+                        <!-- E-mail -->
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>E-mail</h4>
+                                <p>bisporeforma@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Site -->
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Site e Redes Sociais</h4>
+                                <p>www.bisporeforma.com.br</p>
+                                <p>Instagram: @bisporeforma</p>
+                                <p>@bispo_arthurmorais</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Horário -->
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Horário de Atendimento</h4>
+                                <p>Segunda a Sexta: 8h às 18h</p>
+                                <p>Sábado: 8h às 12h</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form fade-in stagger-delay-1">
+                    <form id="budgetForm">
+                        <div class="form-group">
+                            <label class="form-label" for="name">Nome Completo *</label>
+                            <input type="text" id="name" class="form-control" placeholder="Seu nome completo" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="phone">Telefone *</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="(11) 99999-9999" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="email">E-mail *</label>
+                            <input type="email" id="email" class="form-control" placeholder="seuemail@exemplo.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="service">Tipo de Serviço *</label>
+                            <select id="service" class="form-control" required>
+                                <option value="" disabled selected>Selecione um serviço</option>
+                                <option value="reforma">Reforma Residencial</option>
+                                <option value="construcao">Construção Civil</option>
+                                <option value="drywall">Drywall</option>
+                                <option value="eletrica">Instalações Elétricas</option>
+                                <option value="hidraulica">Instalações Hidráulicas</option>
+                                <option value="pintura">Pintura e Revestimento</option>
+                                <option value="arquitetura">Arquitetura e Engenharia</option>
+                                <option value="outro">Outro Serviço</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="message">Descrição do Projeto *</label>
+                            <textarea id="message" class="form-control" placeholder="Descreva brevemente o que precisa fazer..." rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="cta-button" style="width: 100%;">
+                            <i class="fas fa-paper-plane"></i>
+                            Solicitar Orçamento Gratuito
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <div class="footer-logo">BISPO <span>REFORMA</span></div>
+                    <p class="footer-about">Transformando sonhos em realidade há mais de 6 anos. Qualidade, compromisso e transparência em cada projeto de construção civil e reforma.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Links Rápidos</h3>
+                    <div class="footer-links">
+                        <ul>
+                            <li><a href="#home"><i class="fas fa-chevron-right"></i> Início</a></li>
+                            <li><a href="#services"><i class="fas fa-chevron-right"></i> Serviços</a></li>
+                            <li><a href="#process"><i class="fas fa-chevron-right"></i> Processo</a></li>
+                            <li><a href="#team"><i class="fas fa-chevron-right"></i> Nossa Equipe</a></li>
+                            <li><a href="#portfolio"><i class="fas fa-chevron-right"></i> Portfólio</a></li>
+                            <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contato</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Serviços</h3>
+                    <div class="footer-links">
+                        <ul>
+                            <li><a href="#services"><i class="fas fa-chevron-right"></i> Reformas Residenciais</a></li>
+                            <li><a href="#services"><i class="fas fa-chevron-right"></i> Construção Civil</a></li>
+                            <li><a href="#services"><i class="fas fa-chevron-right"></i> Instalações Elétricas</a></li>
+                            <li><a href="#services"><i class="fas fa-chevron-right"></i> Instalações Hidráulicas</a></li>
+                            <li><a href="#services"><i class="fas fa-chevron-right"></i> Drywall</a></li>
+                            <li><a href="#services"><i class="fas fa-chevron-right"></i> Arquitetura</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contato</h3>
+                    <div class="footer-links">
+                        <ul>
+                            <li><a href="tel:11993132994"><i class="fas fa-phone"></i> (11) 99313-2994</a></li>
+                            <li><a href="tel:11959877798"><i class="fas fa-phone"></i> (11) 95987-7798</a></li>
+                            <li><a href="mailto:bisporeforma@gmail.com"><i class="fas fa-envelope"></i> bisporeforma@gmail.com</a></li>
+                            <li><a href="https://www.bisporeforma.com.br" target="_blank"><i class="fas fa-globe"></i> www.bisporeforma.com.br</a></li>
+                            <li><a href="https://instagram.com/bisporeforma" target="_blank"><i class="fab fa-instagram"></i> @bisporeforma</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Bispo Reforma. Todos os direitos reservados. | Comprometidos com seu projeto.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script>
+        // Mobile Navigation
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+        
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            menuToggle.innerHTML = navLinks.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Close menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+                
+                // Update active link
+                document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+                link.classList.add('active');
+            });
+        });
+        
+        // Header scroll effect
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                header.classList.add('header-scrolled');
+            } else {
+                header.classList.remove('header-scrolled');
+            }
+        });
+        
+        // Services filtering
+        const categoryBtns = document.querySelectorAll('.category-btn');
+        const serviceCards = document.querySelectorAll('.service-card');
+        
+        categoryBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                categoryBtns.forEach(b => b.classList.remove('active'));
+                // Add active class to clicked button
+                btn.classList.add('active');
+                
+                const category = btn.getAttribute('data-category');
+                
+                serviceCards.forEach(card => {
+                    if (category === 'all' || card.getAttribute('data-category') === category) {
+                        card.style.display = 'block';
+                        setTimeout(() => {
+                            card.style.opacity = '1';
+                            card.style.transform = 'translateY(0)';
+                        }, 100);
+                    } else {
+                        card.style.opacity = '0';
+                        card.style.transform = 'translateY(20px)';
+                        setTimeout(() => {
+                            card.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+        
+        // Testimonials Slider
+        const swiper = new Swiper('.swiper', {
+            slidesPerView: 1,
+            spaceBetween: 30,
+            loop: true,
+            autoplay: {
+                delay: 6000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            breakpoints: {
+                768: {
+                    slidesPerView: 2,
+                }
+            }
+        });
+        
+        // Form Submission
+        const budgetForm = document.getElementById('budgetForm');
+        
+        budgetForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Get form data
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const email = document.getElementById('email').value;
+            const service = document.getElementById('service').value;
+            const message = document.getElementById('message').value;
+            
+            // Simple validation
+            if (!name || !phone || !email || !service || !message) {
+                alert('Por favor, preencha todos os campos obrigatórios.');
+                return;
+            }
+            
+            // Show success message
+            alert(`Obrigado, ${name}! Seu orçamento foi solicitado com sucesso.\n\nEntraremos em contato em até 24 horas pelos dados informados:\nTelefone: ${phone}\nE-mail: ${email}`);
+            
+            // Reset form
+            budgetForm.reset();
+        });
+        
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all fade-in elements
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    // Update active nav link
+                    document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Scroll to element
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Active nav link on scroll
+        const sections = document.querySelectorAll('section[id]');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                
+                if (scrollY >= (sectionTop - 150)) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            document.querySelectorAll('.nav-links a').forEach(a => {
+                a.classList.remove('active');
+                if (a.getAttribute('href') === `#${current}`) {
+                    a.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
